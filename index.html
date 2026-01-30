@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting Started</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="wrapper" id="wrapper">
+        <div class="section-1" id="section-1">
+            <div class="left-container" id="left-container">
+                <img src="icons/icon-askquestion.png" id="img-askquestion">
+                <h1 id="leftcontainer-title">Напишите нам, если остались вопросы.</h1>
+                <p id="leftcontainer-subtitle" >Мы свяжемся с Вами в течение 24 часов</p>
+            </div>
+            <div class="right-container" id="right-container"> 
+                <div class="name-input-container" id="name-input-container">
+                    <img src="icons/icon-profile-dark.png" id="img-name">
+                    <img src="icons/icon-profile-light.png" id="img-name-light" style="display: none">
+                    <input type="text" placeholder="Как к Вам обращаться?" name="input" id="name-input">
+                </div>
+                <div class="email-container" id="email-container">
+                    <div class="email-input-container" id="email-input-container">
+                        <img src="icons/icon-email-dark.png" id="img-email">
+                        <img src="icons/icon-email-light.png" id="img-email-light" style="display: none">
+                        <input type="text" placeholder="Ваш E-Mail" name="input" id="email-input">
+                    </div>
+                </div>
+                <div class="choose-course-container">
+                    <div class="course-input-container" id="course-input">
+                        <img src="icons/icon-dropdown-dark.png" id="img-dropdown">
+                        <img src="icons/icon-dropdown-light.png" id="img-dropdown-light" style="display: none">
+                        <select name="course" id="dropdown-course">
+                            <option value="" disabled selected id="title-1">Выберите курс</option>
+                            <option value="NEBOSH National Diploma" id="title-NEBOSH">NEBOSH National Diploma</option>
+                            <option value="IOSH Managing Safely" id="title-IOSH">IOSH Managing Safely</option>
+                            <option value="ISEP Foundation Certificate in Environmental Management" id="title-ISEP">ISEP Foundation Certificate in Environmental Management</option>
+                            <option value="NVQ Level 6 Diploma" id="title-NVQ">NVQ Level 6 Diploma</option>
+                            <option value="Other" id="title-other">Other</option>
+                        </select>
+                    </div>
+                    <div class="learning-buttons">
+                        <div class="e-class-button" id="e-class-button">
+                            <img src="icons/icon-eclass-dark.png" id="img-eclass">
+                            <img src="icons/icon-eclass-light.png" id="img-eclass-light" style="display: none">
+                        </div>
+                        <div class="virtualclassroom-button" id="virtual-classroom-button">
+                            <img src="icons/icon-classroom-dark.png" id="img-virtualclassroom">
+                            <img src="icons/icon-classroom-light.png" id="img-virtualclassroom-light" style="display: none">
+                        </div>
+                        <!-- <button id="eclass-button"><img src="icons/icon-eclass.png"></button>
+                        <button id="virtualclassroom-button"><img src="icons/icon-classroom.png"></button> -->
+                    </div>
+                </div>
+                <div class="question-input-container" id="question-input-container">
+                    <img src="icons/icon-inputfield-dark.png" id="img-input-question">
+                    <img src="icons/icon-inputfield-light.png" id="img-input-question-light" style="display: none">
+                    <textarea placeholder="Задайте вопрос" name="question" id="question-input"></textarea>
+                </div>
+                <button id="ask-question-button">Задать вопрос...</button>
+            </div>
+        </div>
+        <div class="section-footer" id="section-footer">
+            <p id="footer-paragraph">Международные курсы по охране труда, доступные каждому человеку.</p>
+            <div class="footer-buttons">
+                <div class="change-language-buttons">
+                    <button id="ru-button">RU</button>
+                    <button id="de-button">DE</button>
+                    <button id="en-button">EN</button>
+                </div>
+                <div class="change-theme-buttons">
+                    <button id="light-theme">Light</button>
+                    <button id="dark-theme">Dark</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+    <script type="text/javascript">
+        (function(){
+            emailjs.init({
+                publicKey: "tbkR0AmHVjjZwkDoE",
+            });
+        })();
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
